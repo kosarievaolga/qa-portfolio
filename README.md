@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35815641/README.md)
 # Olha Kosarieva — Junior Manual QA Engineer
 
 Welcome to my QA portfolio. Here you can find real examples of my work: bug reports, test cases, test documentation, API testing and more. Every project shows the full testing cycle, from planning to reporting.
